@@ -1,0 +1,33 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#2f1e16"/>
+
+  <!-- Top navigation bar (simplified) -->
+  <rect x="0" y="0" width="1200" height="80" fill="#2f1e16"/>
+  <text x="80" y="48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#d4c3b5" letter-spacing="1.5">BEAUTY CITY</text>
+
+  <text x="920" y="48" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d4c3b5" letter-spacing="2">HOME</text>
+  <text x="1010" y="48" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d4c3b5" letter-spacing="2">SERVICES</text>
+  <text x="1105" y="48" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#d4c3b5" letter-spacing="2">BOOKING</text>
+
+  <!-- Main centered content -->
+  <g transform="translate(600,400)">
+    <!-- Card / content container -->
+    <rect x="-460" y="-220" width="920" height="440" rx="12" fill="#3a2a22" opacity="0.92"/>
+
+    <!-- BEAUTY CITY title -->
+    <text x="0" y="-90" font-family="Georgia, serif" font-size="68" font-weight="bold" fill="#e8d9c5" text-anchor="middle" letter-spacing="1">BEAUTY CITY</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="-20" font-family="Georgia, serif" font-size="22" fill="#c9b39a" text-anchor="middle" letter-spacing="0.4">
+      <tspan x="0" dy="0">Luxury beauty treatments designed to make you feel</tspan>
+      <tspan x="0" dy="36">confident, radiant, and beautiful.</tspan>
+    </text>
+
+    <!-- Book Appointment button -->
+    <g transform="translate(0,60)">
+      <rect x="-160" y="-32" width="320" height="64" rx="32" fill="#2f1e16" stroke="#5c4435" stroke-width="1.5"/>
+      <text x="0" y="14" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="500" fill="#d9c6b0" text-anchor="middle" letter-spacing="1.2">Book Appointment</text>
+    </g>
+  </g>
+</svg>
